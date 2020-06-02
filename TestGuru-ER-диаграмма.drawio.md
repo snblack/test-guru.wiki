@@ -1,0 +1,1 @@
+[ER-диаграмма.drawio](https://drive.google.com/file/d/1Oy_mSegzkZQJ-dWtQh-qSbTlquR69wIv/view?usp=sharing)
